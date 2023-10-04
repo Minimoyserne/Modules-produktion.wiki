@@ -1,12 +1,12 @@
 # Load (module - Login.js)
 ## createForm()
 **Sektion:** Opret et Section felt som skal fungere sin form felt men undgå page reload set id til "loginForm".    
-**Brugernavn Labelfelt:** Opret et labelfelt til brugernavnet med attributten name sat til "Brugernavn".
-**Brugernavn Inputfelt:** Opret et inputfelt for brugernavnet med attributten name sat til "Brugernavn" og id sat til "userInput".
-**Password Labelfelt:** Opret et labelfelt til adgangskoden med attributten name sat til "Password".
-**Password Inputfelt:** Opret et inputfelt for adgangskoden med attributten name sat til "Password" og id sat til "passInput".
-**Login Knap:** Opret en knap med teksten "Log ind".
-**Paragraf felt:** Opret et paragraffelt til error information med id sat til "errorText".
+**Brugernavn Labelfelt:** Opret et labelfelt til brugernavnet med attributten name sat til "Brugernavn".    
+**Brugernavn Inputfelt:** Opret et inputfelt for brugernavnet med attributten name sat til "Brugernavn" og id sat til "userInput".    
+**Password Labelfelt:** Opret et labelfelt til adgangskoden med attributten name sat til "Password".    
+**Password Inputfelt:** Opret et inputfelt for adgangskoden med attributten name sat til "Password" og id sat til "passInput".    
+**Login Knap:** Opret en knap med teksten "Log ind".    
+**Paragraf felt:** Opret et paragraffelt til error information med id sat til "errorText".    
 
 **Placering:** Alle de ovenstående elementer skal anbringes centralt under hinanden på webstedet.    
 **Hændelseshåndtering:** Når brugeren trykker på "Log ind" knappen, skal validateUser()-funktionen kaldes ved hjælp af en eventListner.
