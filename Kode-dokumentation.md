@@ -1,6 +1,6 @@
 # Load (module - Login.js)
 ## createForm()
-**Sektion:** Opret et Section felt som skal fungere sin form felt men undgå page reload set id til "loginForm".
+**Sektion:** Opret et Section felt som skal fungere sin form felt men undgå page reload set id til "loginForm".    
 **Brugernavn Labelfelt:** Opret et labelfelt til brugernavnet med attributten name sat til "Brugernavn".
 **Brugernavn Inputfelt:** Opret et inputfelt for brugernavnet med attributten name sat til "Brugernavn" og id sat til "userInput".
 **Password Labelfelt:** Opret et labelfelt til adgangskoden med attributten name sat til "Password".
